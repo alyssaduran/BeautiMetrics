@@ -1,0 +1,578 @@
+[
+    {
+        "brand": "Tatcha",
+        "name": "The Dewy Skin Cream Hydrating & Firming Refillable Moisturizer",
+        "raw_text": "Tatcha|The Dewy Skin Cream Hydrating & Firming Refillable Moisturizer|4.3K|$25.00 - $93.00",
+        "source": "sephora",
+        "price_min": 25.0,
+        "price_max": 93.0,
+        "review_count": 4300
+    },
+    {
+        "brand": "The Ordinary",
+        "name": "Natural Moisturizing Factors + Hyaluronic Acid Daily Moisturizer",
+        "raw_text": "The Ordinary|Natural Moisturizing Factors + Hyaluronic Acid Daily Moisturizer|2.8K|$6.70 - $12.50",
+        "source": "sephora",
+        "price_min": 6.7,
+        "price_max": 12.5,
+        "review_count": 2800
+    },
+    {
+        "brand": "Dermalogica",
+        "name": "Pro-Collagen Banking Water Cream with Peptide Complex and Collagen Amino Acids for Plumping & Preserving Collagen",
+        "raw_text": "Dermalogica|Pro-Collagen Banking Water Cream with Peptide Complex and Collagen Amino Acids for Plumping & Preserving Collagen|279|$76.00|Sponsored|New",
+        "source": "sephora",
+        "price_min": 0.0,
+        "price_max": 0.0,
+        "review_count": 0
+    },
+    {
+        "brand": "AESTURA",
+        "name": "ATOBARRIER365 Cream Moisturizer with Ceramides & Niacinamide for Skin Moisture Barrier Repair",
+        "raw_text": "AESTURA|ATOBARRIER365 Cream Moisturizer with Ceramides & Niacinamide for Skin Moisture Barrier Repair|674|$21.00 - $32.00",
+        "source": "sephora",
+        "price_min": 21.0,
+        "price_max": 32.0,
+        "review_count": 674
+    },
+    {
+        "brand": "rhode",
+        "name": "Barrier Restore Cream Hydrating Daily Moisturizer",
+        "raw_text": "rhode|Barrier Restore Cream Hydrating Daily Moisturizer|247|$20.00 - $32.00",
+        "source": "sephora",
+        "price_min": 20.0,
+        "price_max": 32.0,
+        "review_count": 247
+    },
+    {
+        "brand": "CLINIQUE",
+        "name": "Moisture Surge\u2122 100H Auto-Replenishing Hydrator Gel-Cream Moisturizer with Hyaluronic Acid",
+        "raw_text": "CLINIQUE|Moisture Surge\u2122 100H Auto-Replenishing Hydrator Gel-Cream Moisturizer with Hyaluronic Acid|2.4K|$48.00|Sponsored",
+        "source": "sephora",
+        "price_min": 0.0,
+        "price_max": 0.0,
+        "review_count": 0
+    },
+    {
+        "brand": "Beauty of Joseon",
+        "name": "Dayscreen 2-in-1 SPF 30 Moisturizer with Green Tea-HA + Ceramides",
+        "raw_text": "Beauty of Joseon|Dayscreen 2-in-1 SPF 30 Moisturizer with Green Tea-HA + Ceramides|52|$20.00",
+        "source": "sephora",
+        "price_min": 20.0,
+        "price_max": 20.0,
+        "review_count": 52
+    },
+    {
+        "brand": "Dieux",
+        "name": "Air Angel Peptide Plumping Gel Cream",
+        "raw_text": "Dieux|Air Angel Peptide Plumping Gel Cream|1.1K|$22.00 - $34.00",
+        "source": "sephora",
+        "price_min": 22.0,
+        "price_max": 34.0,
+        "review_count": 1100
+    },
+    {
+        "brand": "Sincerely Yours",
+        "name": "So Soft Daily Barrier Strengthening Lightweight Moisturizer with Hyaluronic Acid, Ceramides and Niacinamide",
+        "raw_text": "Sincerely Yours|So Soft Daily Barrier Strengthening Lightweight Moisturizer with Hyaluronic Acid, Ceramides and Niacinamide|333|$26.00",
+        "source": "sephora",
+        "price_min": 26.0,
+        "price_max": 26.0,
+        "review_count": 333
+    },
+    {
+        "brand": "LANEIGE",
+        "name": "Water Bank Blue Hyaluronic Cream Moisturizer for Moisture Barrier Repair",
+        "raw_text": "LANEIGE|Water Bank Blue Hyaluronic Cream Moisturizer for Moisture Barrier Repair|2.3K|$22.00 - $38.00",
+        "source": "sephora",
+        "price_min": 22.0,
+        "price_max": 38.0,
+        "review_count": 2300
+    },
+    {
+        "brand": "rhode",
+        "name": "Barrier Butter Intensive Moisturizing Balm",
+        "raw_text": "rhode|Barrier Butter Intensive Moisturizing Balm|526|$22.00 - $36.00",
+        "source": "sephora",
+        "price_min": 22.0,
+        "price_max": 36.0,
+        "review_count": 526
+    },
+    {
+        "brand": "Kiehl's Since 1851",
+        "name": "Ultra Facial Refillable Moisturizing Cream with Squalane",
+        "raw_text": "Kiehl's Since 1851|Ultra Facial Refillable Moisturizing Cream with Squalane|3.7K|$26.00 - $115.00",
+        "source": "sephora",
+        "price_min": 26.0,
+        "price_max": 115.0,
+        "review_count": 3700
+    },
+    {
+        "brand": "fresh",
+        "name": "Rose & Hyaluronic Acid Deep Hydration Moisturizer",
+        "raw_text": "fresh|Rose & Hyaluronic Acid Deep Hydration Moisturizer|2.6K|$46.00|Sponsored",
+        "source": "sephora",
+        "price_min": 0.0,
+        "price_max": 0.0,
+        "review_count": 0
+    },
+    {
+        "brand": "Tatcha",
+        "name": "The Water Cream Oil-Free Pore Minimizing Refillable Moisturizer",
+        "raw_text": "Tatcha|The Water Cream Oil-Free Pore Minimizing Refillable Moisturizer|4.6K|$25.00 - $93.00",
+        "source": "sephora",
+        "price_min": 25.0,
+        "price_max": 93.0,
+        "review_count": 4600
+    },
+    {
+        "brand": "AESTURA",
+        "name": "ATOBARRIER365 Lightweight Face Lotion Moisturizer with Ceramides & Niacinamide for Skin Moisture Barrier Repair",
+        "raw_text": "AESTURA|ATOBARRIER365 Lightweight Face Lotion Moisturizer with Ceramides & Niacinamide for Skin Moisture Barrier Repair|319|$32.00",
+        "source": "sephora",
+        "price_min": 32.0,
+        "price_max": 32.0,
+        "review_count": 319
+    },
+    {
+        "brand": "innisfree",
+        "name": "Green Tea Ceramide Refillable Korean Milk Toner for Hydration & Barrier Repair",
+        "raw_text": "innisfree|Green Tea Ceramide Refillable Korean Milk Toner for Hydration & Barrier Repair|408|$15.00 - $24.00",
+        "source": "sephora",
+        "price_min": 15.0,
+        "price_max": 24.0,
+        "review_count": 408
+    },
+    {
+        "brand": "First Aid Beauty",
+        "name": "Ultra Repair Face Lotion Daily Hydration with Colloidal Oatmeal",
+        "raw_text": "First Aid Beauty|Ultra Repair Face Lotion Daily Hydration with Colloidal Oatmeal|1.1K|$28.00|Sponsored",
+        "source": "sephora",
+        "price_min": 0.0,
+        "price_max": 0.0,
+        "review_count": 0
+    },
+    {
+        "brand": "Beauty of Joseon",
+        "name": "Revive Retinol Firming Moisturizer for Plumping & Firming",
+        "raw_text": "Beauty of Joseon|Revive Retinol Firming Moisturizer for Plumping & Firming|7|$24.00",
+        "source": "sephora",
+        "price_min": 24.0,
+        "price_max": 24.0,
+        "review_count": 7
+    },
+    {
+        "brand": "The Ordinary",
+        "name": "Rice Lipids + Ectoin Microemulsion Moisturizer for Soothing Hydration & Reduced Redness",
+        "raw_text": "The Ordinary|Rice Lipids + Ectoin Microemulsion Moisturizer for Soothing Hydration & Reduced Redness|456|$13.00 - $22.50",
+        "source": "sephora",
+        "price_min": 13.0,
+        "price_max": 22.5,
+        "review_count": 456
+    },
+    {
+        "brand": "Beauty of Joseon",
+        "name": "Glow Replenishing Rice Milk Lightweight Hydration Toner",
+        "raw_text": "Beauty of Joseon|Glow Replenishing Rice Milk Lightweight Hydration Toner|172|$18.00",
+        "source": "sephora",
+        "price_min": 18.0,
+        "price_max": 18.0,
+        "review_count": 172
+    },
+    {
+        "brand": "AESTURA",
+        "name": "ATOBARRIER365 Cooling Hydro Soothing Water Cream Moisturizer with Ceramides & Hyaluronic Acid for Moisture Barrier Repair",
+        "raw_text": "AESTURA|ATOBARRIER365 Cooling Hydro Soothing Water Cream Moisturizer with Ceramides & Hyaluronic Acid for Moisture Barrier Repair|214|$32.00|New",
+        "source": "sephora",
+        "price_min": 0.0,
+        "price_max": 0.0,
+        "review_count": 0
+    },
+    {
+        "brand": "Tower 28 Beauty",
+        "name": "SOS Daily Skin Barrier Redness Recovery Moisturizer",
+        "raw_text": "Tower 28 Beauty|SOS Daily Skin Barrier Redness Recovery Moisturizer|1.4K|$14.00 - $36.00",
+        "source": "sephora",
+        "price_min": 14.0,
+        "price_max": 36.0,
+        "review_count": 1400
+    },
+    {
+        "brand": "INNBEAUTY PROJECT",
+        "name": "Extreme Cream Anti-Aging, Firming, & Lifting Refillable Moisturizer",
+        "raw_text": "INNBEAUTY PROJECT|Extreme Cream Anti-Aging, Firming, & Lifting Refillable Moisturizer|1.8K|$24.00 - $50.00",
+        "source": "sephora",
+        "price_min": 24.0,
+        "price_max": 50.0,
+        "review_count": 1800
+    },
+    {
+        "brand": "CLINIQUE",
+        "name": "Dramatically Different\u2122 Moisturizing Gel for Skin Barrier Repair",
+        "raw_text": "CLINIQUE|Dramatically Different\u2122 Moisturizing Gel for Skin Barrier Repair|4.1K|$34.00|Sponsored",
+        "source": "sephora",
+        "price_min": 0.0,
+        "price_max": 0.0,
+        "review_count": 0
+    },
+    {
+        "brand": "fresh",
+        "name": "Black Tea Anti-Aging Moisturizer with Retinol-Alternative BT Matrix",
+        "raw_text": "fresh|Black Tea Anti-Aging Moisturizer with Retinol-Alternative BT Matrix|1.6K|$95.00|Sponsored",
+        "source": "sephora",
+        "price_min": 0.0,
+        "price_max": 0.0,
+        "review_count": 0
+    },
+    {
+        "brand": "Skinfix",
+        "name": "Triple Lipid-Peptide Cream Refillable Barrier Moisturizer with Ceramides",
+        "raw_text": "Skinfix|Triple Lipid-Peptide Cream Refillable Barrier Moisturizer with Ceramides|892|$20.00 - $85.00",
+        "source": "sephora",
+        "price_min": 20.0,
+        "price_max": 85.0,
+        "review_count": 892
+    },
+    {
+        "brand": "Tatcha",
+        "name": "The Dewy Milk Lightweight Plumping and Hydrating Moisturizer",
+        "raw_text": "Tatcha|The Dewy Milk Lightweight Plumping and Hydrating Moisturizer|545|$24.00 - $64.00",
+        "source": "sephora",
+        "price_min": 24.0,
+        "price_max": 64.0,
+        "review_count": 545
+    },
+    {
+        "brand": "LANEIGE",
+        "name": "Cream Skin Milky Toner with Ceramides & Peptides for Nourishing Hydration",
+        "raw_text": "LANEIGE|Cream Skin Milky Toner with Ceramides & Peptides for Nourishing Hydration|1.6K|$6.00 - $48.00",
+        "source": "sephora",
+        "price_min": 6.0,
+        "price_max": 48.0,
+        "review_count": 1600
+    },
+    {
+        "brand": "First Aid Beauty",
+        "name": "Ultra Repair\u00ae Cream Intense Hydration \u2013 Face and Body Moisturizer for Skin Repair",
+        "raw_text": "First Aid Beauty|Ultra Repair\u00ae Cream Intense Hydration \u2013 Face and Body Moisturizer for Skin Repair|10.7K|$20.00 - $50.00",
+        "source": "sephora",
+        "price_min": 20.0,
+        "price_max": 50.0,
+        "review_count": 10700
+    },
+    {
+        "brand": "Youth To The People",
+        "name": "Superfood Air-Whip Lightweight Face Moisturizer with Hyaluronic Acid",
+        "raw_text": "Youth To The People|Superfood Air-Whip Lightweight Face Moisturizer with Hyaluronic Acid|2.8K|$16.00 - $78.00",
+        "source": "sephora",
+        "price_min": 16.0,
+        "price_max": 78.0,
+        "review_count": 2800
+    },
+    {
+        "brand": "Drunk Elephant",
+        "name": "Protini\u2122 Polypeptide Firming Refillable Moisturizer",
+        "raw_text": "Drunk Elephant|Protini\u2122 Polypeptide Firming Refillable Moisturizer|8.6K|$24.00 - $99.00",
+        "source": "sephora",
+        "price_min": 24.0,
+        "price_max": 99.0,
+        "review_count": 8600
+    },
+    {
+        "brand": "Elemis",
+        "name": "Superfood Hydrating and Nourishing Facial Oil",
+        "raw_text": "Elemis|Superfood Hydrating and Nourishing Facial Oil|1.7K|$72.00|Sponsored",
+        "source": "sephora",
+        "price_min": 0.0,
+        "price_max": 0.0,
+        "review_count": 0
+    },
+    {
+        "brand": "Tatcha",
+        "name": "Mini Dewy Milk Moisturizer",
+        "raw_text": "Tatcha|Mini Dewy Milk Moisturizer|545|$24.00",
+        "source": "sephora",
+        "price_min": 24.0,
+        "price_max": 24.0,
+        "review_count": 545
+    },
+    {
+        "brand": "Bobbi Brown",
+        "name": "Vitamin Enriched Face Base Moisturizer & Primer with Vitamin C + Hyaluronic Acid",
+        "raw_text": "Bobbi Brown|Vitamin Enriched Face Base Moisturizer & Primer with Vitamin C + Hyaluronic Acid|4.3K|$25.00 - $113.00",
+        "source": "sephora",
+        "price_min": 25.0,
+        "price_max": 113.0,
+        "review_count": 4300
+    },
+    {
+        "brand": "SEPHORA COLLECTION",
+        "name": "Hydrating & Mattifying Oil-Free Gel Cream",
+        "raw_text": "SEPHORA COLLECTION|Hydrating & Mattifying Oil-Free Gel Cream|225|$10.00|$20.00",
+        "source": "sephora",
+        "price_min": 20.0,
+        "price_max": 20.0,
+        "review_count": 0
+    },
+    {
+        "brand": "The INKEY List",
+        "name": "Peptide Moisturizer",
+        "raw_text": "The INKEY List|Peptide Moisturizer|968|$12.60|$18.00",
+        "source": "sephora",
+        "price_min": 18.0,
+        "price_max": 18.0,
+        "review_count": 0
+    },
+    {
+        "brand": "rhode",
+        "name": "Glazing Mist Hydrating Face Spray",
+        "raw_text": "rhode|Glazing Mist Hydrating Face Spray|704|$30.00",
+        "source": "sephora",
+        "price_min": 30.0,
+        "price_max": 30.0,
+        "review_count": 704
+    },
+    {
+        "brand": "fresh",
+        "name": "Rose Hydration Pore-Minimizing Mist",
+        "raw_text": "fresh|Rose Hydration Pore-Minimizing Mist|66|$27.00|Sponsored",
+        "source": "sephora",
+        "price_min": 0.0,
+        "price_max": 0.0,
+        "review_count": 0
+    },
+    {
+        "brand": "Beauty of Joseon",
+        "name": "Dynasty Cream",
+        "raw_text": "Beauty of Joseon|Dynasty Cream|91|$24.00",
+        "source": "sephora",
+        "price_min": 24.0,
+        "price_max": 24.0,
+        "review_count": 91
+    },
+    {
+        "brand": "Glow Recipe",
+        "name": "Watermelon Pink Juice Refillable Oil-Free Face Moisturizer",
+        "raw_text": "Glow Recipe|Watermelon Pink Juice Refillable Oil-Free Face Moisturizer|3.3K|$21.00 - $40.00",
+        "source": "sephora",
+        "price_min": 21.0,
+        "price_max": 40.0,
+        "review_count": 3300
+    },
+    {
+        "brand": "Paula's Choice",
+        "name": "Pro-Collagen Peptide Plumping Gel-Cream Moisturizer",
+        "raw_text": "Paula's Choice|Pro-Collagen Peptide Plumping Gel-Cream Moisturizer|1.1K|$19.00 - $49.00",
+        "source": "sephora",
+        "price_min": 19.0,
+        "price_max": 49.0,
+        "review_count": 1100
+    },
+    {
+        "brand": "Dieux",
+        "name": "Mini Air Angel Peptide Plumping Gel Cream",
+        "raw_text": "Dieux|Mini Air Angel Peptide Plumping Gel Cream|1.1K|$22.00",
+        "source": "sephora",
+        "price_min": 22.0,
+        "price_max": 22.0,
+        "review_count": 1100
+    },
+    {
+        "brand": "Charlotte Tilbury",
+        "name": "Magic Cream Anti-Aging Moisturizer with Hyaluronic Acid",
+        "raw_text": "Charlotte Tilbury|Magic Cream Anti-Aging Moisturizer with Hyaluronic Acid|452|$32.00 - $105.00",
+        "source": "sephora",
+        "price_min": 32.0,
+        "price_max": 105.0,
+        "review_count": 452
+    },
+    {
+        "brand": "Glow Recipe",
+        "name": "Plum Plump Refillable Hyaluronic Acid Moisturizer",
+        "raw_text": "Glow Recipe|Plum Plump Refillable Hyaluronic Acid Moisturizer|2.4K|$21.00 - $40.00",
+        "source": "sephora",
+        "price_min": 21.0,
+        "price_max": 40.0,
+        "review_count": 2400
+    },
+    {
+        "brand": "innisfree",
+        "name": "Mini Green Tea Ceramide Milk Toner for Hydration & Barrier Repair",
+        "raw_text": "innisfree|Mini Green Tea Ceramide Milk Toner for Hydration & Barrier Repair|408|$15.00",
+        "source": "sephora",
+        "price_min": 15.0,
+        "price_max": 15.0,
+        "review_count": 408
+    },
+    {
+        "brand": "innisfree",
+        "name": "Green Tea Ceramide Cream for Redness & Barrier Repair",
+        "raw_text": "innisfree|Green Tea Ceramide Cream for Redness & Barrier Repair|261|$30.00",
+        "source": "sephora",
+        "price_min": 30.0,
+        "price_max": 30.0,
+        "review_count": 261
+    },
+    {
+        "brand": "innisfree",
+        "name": "Green Tea Hyaluronic Acid Korean Hydrating Moisturizer for Skin Barrier Repair\u200b",
+        "raw_text": "innisfree|Green Tea Hyaluronic Acid Korean Hydrating Moisturizer for Skin Barrier Repair\u200b|802|$18.00 - $40.00",
+        "source": "sephora",
+        "price_min": 18.0,
+        "price_max": 40.0,
+        "review_count": 802
+    },
+    {
+        "brand": "AESTURA",
+        "name": "Mini ATOBARRIER365 Cream Moisturizer with Ceramides & Niacinamide for Skin Moisture Barrier Repair",
+        "raw_text": "AESTURA|Mini ATOBARRIER365 Cream Moisturizer with Ceramides & Niacinamide for Skin Moisture Barrier Repair|674|$21.00",
+        "source": "sephora",
+        "price_min": 21.0,
+        "price_max": 21.0,
+        "review_count": 674
+    },
+    {
+        "brand": "Clarins",
+        "name": "Multi-Active Day Moisturizer for Lines, Pores, Glow with Niacinamide",
+        "raw_text": "Clarins|Multi-Active Day Moisturizer for Lines, Pores, Glow with Niacinamide|1.3K|$62.00|Sponsored",
+        "source": "sephora",
+        "price_min": 0.0,
+        "price_max": 0.0,
+        "review_count": 0
+    },
+    {
+        "brand": "rhode",
+        "name": "Glazing Milk Hydrating Ceramide Facial Essence",
+        "raw_text": "rhode|Glazing Milk Hydrating Ceramide Facial Essence|2.4K|$20.00 - $32.00",
+        "source": "sephora",
+        "price_min": 20.0,
+        "price_max": 32.0,
+        "review_count": 2400
+    },
+    {
+        "brand": "The Ordinary",
+        "name": "Natural Moisturizing Factors + Beta Glucan Lightweight Gel Moisturizer",
+        "raw_text": "The Ordinary|Natural Moisturizing Factors + Beta Glucan Lightweight Gel Moisturizer|700|$13.50",
+        "source": "sephora",
+        "price_min": 13.5,
+        "price_max": 13.5,
+        "review_count": 700
+    },
+    {
+        "brand": "ILIA",
+        "name": "The Base Face Milk Lightweight Moisturizer with Hyaluronic Acid",
+        "raw_text": "ILIA|The Base Face Milk Lightweight Moisturizer with Hyaluronic Acid|1.2K|$28.00 - $58.00",
+        "source": "sephora",
+        "price_min": 28.0,
+        "price_max": 58.0,
+        "review_count": 1200
+    },
+    {
+        "brand": "Farmacy",
+        "name": "Honey Halo Ultra-Hydrating Ceramide Moisturizer",
+        "raw_text": "Farmacy|Honey Halo Ultra-Hydrating Ceramide Moisturizer|2.6K|$25.00 - $84.00",
+        "source": "sephora",
+        "price_min": 25.0,
+        "price_max": 84.0,
+        "review_count": 2600
+    },
+    {
+        "brand": "The Ordinary",
+        "name": "Mini Natural Moisturizing Factors + Hyaluronic Acid Daily Moisturizer",
+        "raw_text": "The Ordinary|Mini Natural Moisturizing Factors + Hyaluronic Acid Daily Moisturizer|851|$6.70",
+        "source": "sephora",
+        "price_min": 6.7,
+        "price_max": 6.7,
+        "review_count": 851
+    },
+    {
+        "brand": "CLINIQUE",
+        "name": "Moisture Surge\u2122 100H Auto-Replenishing Hydrator Gel-Cream Moisturizer with Hyaluronic Acid",
+        "raw_text": "CLINIQUE|Moisture Surge\u2122 100H Auto-Replenishing Hydrator Gel-Cream Moisturizer with Hyaluronic Acid|2.4K|$17.00 - $89.00",
+        "source": "sephora",
+        "price_min": 17.0,
+        "price_max": 89.0,
+        "review_count": 2400
+    },
+    {
+        "brand": "belif",
+        "name": "The True Cream Aqua Bomb with Hyaluronic Acid and Niacinamide",
+        "raw_text": "belif|The True Cream Aqua Bomb with Hyaluronic Acid and Niacinamide|1.2K|$24.00 - $67.00",
+        "source": "sephora",
+        "price_min": 24.0,
+        "price_max": 67.0,
+        "review_count": 1200
+    },
+    {
+        "brand": "Experiment",
+        "name": "Molecular Mesh Barrier Strengthening Moisturizer with Ectoin + Centella",
+        "raw_text": "Experiment|Molecular Mesh Barrier Strengthening Moisturizer with Ectoin + Centella|223|$30.00",
+        "source": "sephora",
+        "price_min": 30.0,
+        "price_max": 30.0,
+        "review_count": 223
+    },
+    {
+        "brand": "Tatcha",
+        "name": "Indigo Overnight Repair Redness Reducing Barrier Cream Moisturizer",
+        "raw_text": "Tatcha|Indigo Overnight Repair Redness Reducing Barrier Cream Moisturizer|1.4K|$28.00 - $94.00",
+        "source": "sephora",
+        "price_min": 28.0,
+        "price_max": 94.0,
+        "review_count": 1400
+    },
+    {
+        "brand": "Caudalie",
+        "name": "Vinoperfect Brightening Refillable Moisturizer with Niacinamide",
+        "raw_text": "Caudalie|Vinoperfect Brightening Refillable Moisturizer with Niacinamide|1.2K|$55.00 - $65.00",
+        "source": "sephora",
+        "price_min": 55.0,
+        "price_max": 65.0,
+        "review_count": 1200
+    },
+    {
+        "brand": "LANEIGE",
+        "name": "Mini Cream Skin Milky Toner with Ceramides & Peptides for Nourishing Hydration",
+        "raw_text": "LANEIGE|Mini Cream Skin Milky Toner with Ceramides & Peptides for Nourishing Hydration|399|$16.00",
+        "source": "sephora",
+        "price_min": 16.0,
+        "price_max": 16.0,
+        "review_count": 399
+    },
+    {
+        "brand": "Dieux",
+        "name": "Skin Mercy Intense Recovery Cream for Sensitive & Eczema-Prone Skin",
+        "raw_text": "Dieux|Skin Mercy Intense Recovery Cream for Sensitive & Eczema-Prone Skin|372|$38.00",
+        "source": "sephora",
+        "price_min": 38.0,
+        "price_max": 38.0,
+        "review_count": 372
+    },
+    {
+        "brand": "Hanyul",
+        "name": "Korean Yuja Brightening Sleeping Mask & Moisturizer with Vitamin C and Niacinamide",
+        "raw_text": "Hanyul|Korean Yuja Brightening Sleeping Mask & Moisturizer with Vitamin C and Niacinamide|367|$15.00 - $30.00",
+        "source": "sephora",
+        "price_min": 15.0,
+        "price_max": 30.0,
+        "review_count": 367
+    },
+    {
+        "brand": "SEPHORA COLLECTION",
+        "name": "HYDRATE - Hydrating Balmy Rich Cream Refillable Moisturizer with Lipids + Ceramides",
+        "raw_text": "SEPHORA COLLECTION|HYDRATE - Hydrating Balmy Rich Cream Refillable Moisturizer with Lipids + Ceramides|191|$17.00 - $20.00",
+        "source": "sephora",
+        "price_min": 17.0,
+        "price_max": 20.0,
+        "review_count": 191
+    },
+    {
+        "brand": "belif",
+        "name": "The True Cream Moisturizing Bomb with Peptide and Ceramide",
+        "raw_text": "belif|The True Cream Moisturizing Bomb with Peptide and Ceramide|1.1K|$24.00 - $67.00",
+        "source": "sephora",
+        "price_min": 24.0,
+        "price_max": 67.0,
+        "review_count": 1100
+    }
+]
